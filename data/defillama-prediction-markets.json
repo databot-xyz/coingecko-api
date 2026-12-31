@@ -21,7 +21,7 @@
     "name": "Polymarket",
     "logo": "https://icons.llamao.fi/icons/protocols/polymarket?w=48&h=48",
     "chains": "2 chains",
-    "tvl": 307650000,
+    "tvl": 309610000,
     "volume_7d": 1287000000,
     "fees_7d": 32650000,
     "revenue_7d": 3730000,
@@ -29,16 +29,16 @@
     "volume_30d": 5723000000,
     "fees_30d": 139180000,
     "revenue_30d": 18170000,
-    "volume_24h": 181850000,
-    "fees_24h": 4270000,
-    "revenue_24h": 517107
+    "volume_24h": 181530000,
+    "fees_24h": 4230000,
+    "revenue_24h": 473444
   },
   {
     "rank": 3,
     "name": "Predict Fun",
     "logo": "https://icons.llamao.fi/icons/protocols/predict-fun?w=48&h=48",
     "chains": "2 chains",
-    "tvl": 8440000,
+    "tvl": 7840000,
     "volume_7d": 149370000,
     "fees_7d": 1480000,
     "revenue_7d": 684714,
@@ -46,9 +46,9 @@
     "volume_30d": 608380000,
     "fees_30d": 6180000,
     "revenue_30d": 2850000,
-    "volume_24h": 21900000,
-    "fees_24h": 215023,
-    "revenue_24h": 102334
+    "volume_24h": 21360000,
+    "fees_24h": 212913,
+    "revenue_24h": 100416
   },
   {
     "rank": 4,
@@ -80,7 +80,7 @@
     "volume_30d": 280740000,
     "fees_30d": 0,
     "revenue_30d": 0,
-    "volume_24h": 9550000,
+    "volume_24h": 9090000,
     "fees_24h": 0,
     "revenue_24h": 0
   },
@@ -97,9 +97,9 @@
     "volume_30d": 112080000,
     "fees_30d": 4665,
     "revenue_30d": 4645,
-    "volume_24h": 4040000,
-    "fees_24h": 364,
-    "revenue_24h": 364
+    "volume_24h": 4580000,
+    "fees_24h": 334,
+    "revenue_24h": 334
   },
   {
     "rank": 7,
@@ -114,9 +114,9 @@
     "volume_30d": 131050000.00000001,
     "fees_30d": 239676,
     "revenue_30d": 239676,
-    "volume_24h": 4850000,
-    "fees_24h": 9196,
-    "revenue_24h": 9196
+    "volume_24h": 4650000,
+    "fees_24h": 7707,
+    "revenue_24h": 7707
   },
   {
     "rank": 8,
@@ -125,14 +125,14 @@
     "chains": "2 chains",
     "tvl": null,
     "volume_7d": 12530000,
-    "fees_7d": 132206,
-    "revenue_7d": 132206,
+    "fees_7d": 155380,
+    "revenue_7d": 155380,
     "mcap_tvl": null,
     "volume_30d": 46740000,
-    "fees_30d": 646892,
-    "revenue_30d": 646892,
+    "fees_30d": 670066,
+    "revenue_30d": 670066,
     "volume_24h": 1410000,
-    "fees_24h": 21988,
-    "revenue_24h": 21988
+    "fees_24h": 23174,
+    "revenue_24h": 23174
   }
 ]
